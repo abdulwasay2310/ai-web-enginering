@@ -1,0 +1,1 @@
+print("assalam-o-alaikum Hafiz Abdul Wasay")
